@@ -20,13 +20,13 @@ Note:  Although Unity is our preferred game engine of choice for this project, w
 
 ### 2D Assets
 1. Free 2D assets on the Unity store:
-  * [2D Assets](https://assetstore.unity.com/?category=2d&free=true&orderBy=1&rows=96)
-* [Free 2D Mega Pack](https://assetstore.unity.com/packages/2d/free-2d-mega-pack-177430)
-* [Free Stylized PBR Textures Pack](https://assetstore.unity.com/packages/2d/textures-materials/free-stylized-pbr-textures-pack-111778)
-* [Game GUI Buttons](https://assetstore.unity.com/packages/2d/gui/icons/game-gui-buttons-96277)
-* [Clean Vector Icons](https://assetstore.unity.com/packages/2d/gui/icons/clean-vector-icons-132084)
-* [Fantasy Wooden GUI](https://assetstore.unity.com/packages/2d/gui/fantasy-wooden-gui-free-103811)
-* [Free UI Pack](https://assetstore.unity.com/packages/2d/gui/icons/free-ui-pack-170878)
+   * [2D Assets](https://assetstore.unity.com/?category=2d&free=true&orderBy=1&rows=96)
+   * [Free 2D Mega Pack](https://assetstore.unity.com/packages/2d/free-2d-mega-pack-177430)
+   * [Free Stylized PBR Textures Pack](https://assetstore.unity.com/packages/2d/textures-materials/free-stylized-pbr-textures-pack-111778)
+   * [Game GUI Buttons](https://assetstore.unity.com/packages/2d/gui/icons/game-gui-buttons-96277)
+   * [Clean Vector Icons](https://assetstore.unity.com/packages/2d/gui/icons/clean-vector-icons-132084)
+   * [Fantasy Wooden GUI](https://assetstore.unity.com/packages/2d/gui/fantasy-wooden-gui-free-103811)
+   * [Free UI Pack](https://assetstore.unity.com/packages/2d/gui/icons/free-ui-pack-170878)
 2. [itch.io Game Assets](https://itch.io/game-assets/free/tag-top-down)
 3. [Unreal Engine Marketplace](https://unrealengine.com/marketplace/en-US/content-cat/assets/2d?count=20&sortBy=effectiveDate&sortDir=DESC&start=0) (Most cost money)
 4. [2D Game Assets](https://www.gamedevmarket.net/category/2d/?type=free)
