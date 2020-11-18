@@ -20,9 +20,9 @@ Note:  Although Unity is our preferred game engine of choice for this project, w
 
 ### 2D Assets
 1. Free 2D assets on the Unity store:
-* * [2D Assets](https://assetstore.unity.com/?category=2d&free=true&orderBy=1&rows=96)
-* * [Free 2D Mega Pack](https://assetstore.unity.com/packages/2d/free-2d-mega-pack-177430)
-* * [Free Stylized PBR Textures Pack](https://assetstore.unity.com/packages/2d/textures-materials/free-stylized-pbr-textures-pack-111778)
+  * [2D Assets](https://assetstore.unity.com/?category=2d&free=true&orderBy=1&rows=96)
+  * [Free 2D Mega Pack](https://assetstore.unity.com/packages/2d/free-2d-mega-pack-177430)
+  * [Free Stylized PBR Textures Pack](https://assetstore.unity.com/packages/2d/textures-materials/free-stylized-pbr-textures-pack-111778)
 * * [Game GUI Buttons](https://assetstore.unity.com/packages/2d/gui/icons/game-gui-buttons-96277)
 * * [Clean Vector Icons](https://assetstore.unity.com/packages/2d/gui/icons/clean-vector-icons-132084)
 * * [Fantasy Wooden GUI](https://assetstore.unity.com/packages/2d/gui/fantasy-wooden-gui-free-103811)
