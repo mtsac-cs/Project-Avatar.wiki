@@ -12,7 +12,7 @@ Note:  Although Unity is our preferred game engine of choice for this project, w
 1. [DevSquad](https://www.youtube.com/user/VirtusEdu):  Best place to start learning UE4; Learn UE4 by making games; Lots of game choices to learn.
 2. [Mathew Wadstien](https://www.youtube.com/channel/UCOVfF7PfLbRdVEm0hONTrNQ/playlists):  Learn about literally everything in UE4; Mainly useful if you want to learn what something is.
 3. [Dean Ashford](https://www.youtube.com/c/DeanAshford/videos):  More UE4 Tutorials;  Focuses on niche things like doing magic circles.
-4. [UnrealGaimeDev](https://www.youtube.com/channel/UCRnPBe1tJpXA0lccx_U1mww/playlists):  Lots of good RPG tutorials.
+4. [UnrealGameDev](https://www.youtube.com/channel/UCRnPBe1tJpXA0lccx_U1mww/playlists):  Lots of good RPG tutorials.
 5. [Tesla Dev](https://www.youtube.com/user/TeslaUE4/videos):  More UE4 game tutorials.
 6. [PryoDev](https://www.youtube.com/channel/UCC8f6SxKJElVvaRb7nF4Axg/videos):  More UE4 tutorials.
 7. [Ryan Laley Games](https://www.youtube.com/c/RyanLaley/videos):  More UE4 tutorials.
